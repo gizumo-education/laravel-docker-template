@@ -8,7 +8,6 @@
         <form method="POST" action="{{ route('todo.update', $todo->id) }}">
           @csrf
           @method('PUT')
-          <input type="hidden" name="_method" value="PUT">
           <div class="form-group row">
             <label for="name" class="col-md-4 col-form-label text-md-right">ToDo入力</label>
             <div class="col-md-6">
