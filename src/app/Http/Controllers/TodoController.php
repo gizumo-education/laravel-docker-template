@@ -58,8 +58,7 @@ class TodoController extends Controller
         $todo->save();
 
         return redirect()->route('todo.show' , $todo->id);
-
-        }
+    }
 
     public function delete($id)
     {
